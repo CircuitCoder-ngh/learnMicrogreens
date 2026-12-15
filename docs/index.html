@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roots in Water: a practical guide to simple hydroponics</title>
+<meta name="description" content="A practical, illustrated guidebook to growing lettuce, herbs, microgreens and more in simple hydroponic systems: Kratky, deep water culture and wick. Read online or print the PDF booklet.">
+<meta property="og:title" content="Roots in Water: a practical guide to simple hydroponics">
+<meta property="og:description" content="Grow greens, herbs and microgreens in water. Build a system, mix nutrients, and look up pH, EC, light and harvest times for 16 plants.">
+<meta property="og:type" content="book">
+<meta name="theme-color" content="#e3f0f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e3f0f6'/%3E%3Cpath d='M16 18c-6-1-9-6-8-11 5 0 8 4 8 11zm0 0c6-1 9-6 8-11-5 0-8 4-8 11z' fill='%232f8a3a'/%3E%3Cpath d='M4 20h24' stroke='%232a78a8' stroke-width='2'/%3E%3Cpath d='M16 18v10M13 21l-2 6M19 21l2 6' stroke='%23c4b48c' stroke-width='1.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/guide.css">
+<script defer src="assets/js/data.js"></script>
+<script defer src="assets/js/art.js"></script>
+<script defer src="assets/js/charts.js"></script>
+<script defer src="assets/js/app.js"></script>
+</head>
+<body>
+
+<!-- ============================================================ PRINT: cover, inside cover, contents -->
+<section class="cover print-only" aria-hidden="true"><div data-art="cover"></div></section>
+
+<section class="inside-cover print-only">
+  <h2>About this booklet</h2>
+  <p>Roots in Water is a practical guide to growing food in simple hydroponic systems at home: a tote of lettuce on the kitchen counter, a jar of basil on the windowsill, a tray of microgreens on a shelf. It explains how each system works, how to mix and check the nutrient solution, and gives target numbers and harvest times for 16 plants and 11 microgreens.</p>
+  <p>The numbers in this booklet are practical starting points compiled from university controlled-environment growing guides and common grower references. Published values vary, so stay near the middle of each range and adjust by watching your plants.</p>
+  <p>Read online, with calculators: see the web version of this guide.</p>
+  <p><strong>Safety.</strong> pH Down and pH Up are acids and alkalis. Wear gloves and eye protection when handling them, store all nutrients and adjusters out of reach of children and pets, and keep electrical plugs above the level of any water, with a drip loop in every cord.</p>
+  <p>Set in Atkinson Hyperlegible Next, a typeface designed by the Braille Institute so that every letter and number is easy to tell apart.</p>
+</section>
+
+<section class="contents print-only">
+  <div class="tank"><h2>Contents</h2></div>
+  <ol data-contents>
+    <li data-for="how"><span class="n">1</span><span class="t">How hydroponics works<small>Water, nutrients, oxygen and light</small></span><span class="p"></span></li>
+    <li data-for="systems"><span class="n">2</span><span class="t">Choose a simple system<small>Kratky, deep water culture, wick and mats</small></span><span class="p"></span></li>
+    <li data-for="build"><span class="n">3</span><span class="t">Build your first system<small>Shopping list and step-by-step builds</small></span><span class="p"></span></li>
+    <li data-for="seeds"><span class="n">4</span><span class="t">Start seeds and cuttings<small>From cube to net cup in two weeks</small></span><span class="p"></span></li>
+    <li data-for="solution"><span class="n">5</span><span class="t">Mix and manage the solution<small>Nutrients, EC, pH, top-ups and oxygen</small></span><span class="p"></span></li>
+    <li data-for="light"><span class="n">6</span><span class="t">Light and temperature<small>Daily light, hours and climate targets</small></span><span class="p"></span></li>
+    <li data-for="plants"><span class="n">7</span><span class="t">Plant profiles<small>16 plants side by side, then two facing pages each</small></span><span class="p"></span></li>
+    <li data-for="micro"><span class="n">8</span><span class="t">Microgreens on mats<small>11 varieties from seed to harvest</small></span><span class="p"></span></li>
+    <li data-for="routine"><span class="n">9</span><span class="t">Routine care<small>What to check, and how often</small></span><span class="p"></span></li>
+    <li data-for="trouble"><span class="n">10</span><span class="t">Troubleshooting<small>Read the leaves, then check the water</small></span><span class="p"></span></li>
+    <li data-for="reference"><span class="n">11</span><span class="t">Grow log and reference<small>Log sheets, conversions and glossary</small></span><span class="p"></span></li>
+  </ol>
+  <p class="how">Every chapter uses the same three colors: <strong>blue</strong> for water and nutrient solution, <strong>green</strong> for the plant and its growth, and <strong>magenta</strong> for grow light.</p>
+</section>
+
+<!-- ============================================================ SCREEN: hero -->
+<header class="hero screen-only">
+  <h1 class="visually-hidden">Roots in Water: a practical guide to simple hydroponics</h1>
+  <div data-art="hero"></div>
+  <div class="hero-bar">
+    <p>Grow lettuce, herbs and microgreens in water, with a tote, a jar or a tray. Read it here or print the booklet.</p>
+    <a class="button" href="pdf/roots-in-water-half-letter.pdf" download>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m-4-4 4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Download the PDF
+    </a>
+    <a class="button quiet" href="#how">Start reading</a>
+  </div>
+</header>
+
+<div class="book">
+  <aside class="side screen-only" aria-label="Guide contents">
+    <h2>Contents</h2>
+    <ol data-nav></ol>
+    <div class="downloads">
+      <p>Printable booklet</p>
+      <a href="pdf/roots-in-water-half-letter.pdf" download>PDF, half-letter pages</a>
+      <a href="pdf/roots-in-water-booklet-letter.pdf" download>Ready to fold, US Letter</a>
+      <a href="pdf/roots-in-water-a5.pdf" download>PDF, A5 pages</a>
+      <a href="pdf/roots-in-water-booklet-a4.pdf" download>Ready to fold, A4</a>
+    </div>
+  </aside>
+
+<main id="main">
+  <details class="mobile-toc screen-only">
+    <summary>Contents and downloads</summary>
+    <ol data-nav></ol>
+    <div class="downloads">
+      <a href="pdf/roots-in-water-half-letter.pdf" download>PDF booklet</a>
+      <a href="pdf/roots-in-water-booklet-letter.pdf" download>Ready to fold (Letter)</a>
+      <a href="pdf/roots-in-water-booklet-a4.pdf" download>Ready to fold (A4)</a>
+    </div>
+  </details>
+
+<!-- ============================================================ 1 -->
+<section class="chapter" id="how" data-title="How hydroponics works">
+  <p class="chapter-no">Chapter 1</p>
+  <div class="tank"><h2>How hydroponics works</h2></div>
+  <p class="lede">In soil, roots search for water, food and air. In hydroponics you hand all three to them directly, dissolved in water, and the plant spends its energy on leaves instead of roots.</p>
+
+  <p>A hydroponic plant sits in a small basket called a <strong>net cup</strong>, held by a lid above a container of water. A starter plug of rockwool or similar material, called the <strong>medium</strong>, holds the seedling upright. Its roots grow through the slots of the cup into the <strong>nutrient solution</strong>: water with fertilizer salts dissolved in it.</p>
+
+  <figure class="fig">
+    <div data-art="needs"></div>
+    <figcaption><strong>What every system has to supply.</strong> Each system in this guide is a different way of delivering these four things to the roots. When something goes wrong, one of them is usually missing.</figcaption>
+  </figure>
+
+  <h3>The four things you manage</h3>
+  <dl class="notes-list">
+    <div><dt>Water</dt><dd>Roots sit in it or wick it up. Use a container that blocks light, or algae will grow in it.</dd></div>
+    <div><dt>Nutrients</dt><dd>A complete hydroponic fertilizer dissolved in water. You measure its strength with an <abbr title="electrical conductivity">EC</abbr> meter and its acidity with a pH test.</dd></div>
+    <div><dt>Oxygen</dt><dd>Roots breathe. They get air from a gap above the water (Kratky), from bubbles (deep water culture), or from an airy medium (wick). Warm water holds less oxygen, so keep it cool.</dd></div>
+    <div><dt>Light</dt><dd>Indoors, an LED grow light on a timer. Leafy greens need about as much light as a bright spring day; fruiting plants need much more.</dd></div>
+  </dl>
+
+  <h3>Why grow this way</h3>
+  <ul>
+    <li><strong>Fast.</strong> Lettuce is ready in 5 to 8 weeks from seed, often faster than in the garden.</li>
+    <li><strong>Clean and compact.</strong> No soil, no mess, no weeds. A tote fits on a shelf.</li>
+    <li><strong>Year-round.</strong> With a grow light, the season is whatever you set the timer to.</li>
+    <li><strong>Water-thrifty.</strong> Water only leaves through the plant, not into the ground.</li>
+  </ul>
+
+  <div class="note leaf">
+    <strong>Start small, start with lettuce</strong>
+    <p>A single tote of lettuce and basil will teach you everything in this book within six weeks. Add a second system once the first harvest is in.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 2 -->
+<section class="chapter" id="systems" data-title="Choose a simple system">
+  <p class="chapter-no">Chapter 2</p>
+  <div class="tank"><h2>Choose a simple system</h2></div>
+  <p class="lede">Four systems cover almost everything a home grower needs. None of them needs a plumber, and only one needs electricity.</p>
+
+  <h3>Kratky: set it and leave it</h3>
+  <p>Named after Dr. Bernard Kratky of the University of Hawaii, who developed it. You fill the container once, and the plant drinks the water down as it grows. As the level drops, it leaves a growing pocket of moist air under the lid. The upper roots breathe in that air while the lower roots drink. No pump, no power, no moving parts.</p>
+  <figure class="fig">
+    <div data-art="kratky"></div>
+    <figcaption><strong>A Kratky tote at transplant.</strong> The solution just touches the bottom of the net cup. Within days, roots grow down to follow the water as it drops.</figcaption>
+  </figure>
+  <figure class="fig">
+    <div data-art="kratky-time"></div>
+    <figcaption><strong>The air gap grows with the plant.</strong> By harvest, most of the water is gone and the upper roots hang in damp air. This is why you never refill a Kratky container to the top: it would drown the roots that breathe.</figcaption>
+  </figure>
+
+  <h3>Deep water culture (DWC): roots in bubbling water</h3>
+  <p>The same tote, plus an aquarium air pump. An air stone on the bottom fills the water with bubbles, so roots can live fully submerged. Plants grow a little faster than in Kratky and big plants like tomatoes do well, but you top up the water and check pH and EC every few days.</p>
+  <figure class="fig">
+    <div data-art="dwc"></div>
+    <figcaption><strong>Deep water culture.</strong> The check valve stops water from siphoning back into the pump if the power goes out. Keep the pump above the water line, or use a check valve.</figcaption>
+  </figure>
+
+  <h3>Wick: a self-watering pot</h3>
+  <p>A pot of light, airy medium such as coco coir and perlite sits above a reservoir. Cotton or nylon wicks draw solution up into the medium, which holds both water and air around the roots. It is slow but forgiving, and good for herbs on a windowsill. It is too slow for thirsty plants like tomatoes.</p>
+  <figure class="fig narrow">
+    <div data-art="wick"></div>
+    <figcaption><strong>A wick pot.</strong> Use two or three thick wicks, and flush the medium with plain water every two weeks so salts do not build up.</figcaption>
+  </figure>
+
+  <h3>Microgreen mats: a crop in ten days</h3>
+  <p>Seeds are sown thickly on a fiber mat in a shallow tray and harvested as seedlings, 1 to 3 weeks later. It is the quickest harvest in hydroponics. Chapter 8 covers it in full.</p>
+  <figure class="fig">
+    <div data-art="mat"></div>
+    <figcaption><strong>Nested trays.</strong> The top tray has drainage holes and holds the mat. The bottom tray holds a shallow layer of water that the mat soaks up.</figcaption>
+  </figure>
+
+  <h3>Which one should you build?</h3>
+  <div class="table-wrap">
+    <table class="compare">
+      <thead><tr><th></th><th>Kratky</th><th>Deep water</th><th>Wick</th><th>Mats</th></tr></thead>
+      <tbody>
+        <tr><th>Power</th><td>None</td><td>Air pump</td><td>None</td><td>None</td></tr>
+        <tr><th>Effort</th><td><span class="rating" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Lowest</td><td><span class="rating" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Medium</td><td><span class="rating" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Low</td><td><span class="rating" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Daily watering</td></tr>
+        <tr><th>Checks</th><td>At planting, then weekly</td><td>Every 2 to 3 days</td><td>Weekly</td><td>Daily</td></tr>
+        <tr><th>Best for</th><td>Lettuce, greens, herbs</td><td>Everything, including tomatoes</td><td>Herbs, small plants</td><td>Microgreens</td></tr>
+        <tr><th>Watch out for</th><td>Refilling to the top</td><td>Warm water, pump failure</td><td>Salt buildup</td><td>Mold from overwatering</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Start with <strong>Kratky</strong>. It teaches you solution, light and plants without the extra moving parts. Every Kratky tote can be turned into DWC later by adding an air pump.</p>
+</section>
+
+<!-- ============================================================ 3 -->
+<section class="chapter" id="build" data-title="Build your first system">
+  <p class="chapter-no">Chapter 3</p>
+  <div class="tank"><h2>Build your first system</h2></div>
+  <p class="lede">An afternoon and a drill turn a storage tote into a garden. Here is everything you need, and how to put it together.</p>
+
+  <h3>Shopping list</h3>
+  <h4>For a Kratky tote</h4>
+  <ul class="checks">
+    <li><strong>Opaque storage tote with lid</strong>, about 25 L (27 qt), black or dark. If it lets light through, wrap it in foil tape or paint it.</li>
+    <li><strong>Net cups</strong>, 5 to 7.5 cm (2 to 3 in). One per plant.</li>
+    <li><strong>Hole saw</strong> slightly smaller than the cup rim, so the lip rests on the lid.</li>
+    <li><strong>Starter plugs</strong>: rockwool cubes, or peat or coco plugs.</li>
+    <li><strong>Hydroponic nutrient</strong>: a complete two-part or one-part hydroponic formula. Garden fertilizer will not work; it lacks the full set of trace minerals that water does not supply.</li>
+    <li><strong>pH test kit or pen</strong>, plus pH Down (and pH Up if your water is soft).</li>
+    <li><strong>EC or TDS meter</strong>. An inexpensive pen is fine.</li>
+    <li><strong>Measuring syringes or spoons</strong> for nutrients, and a jug marked in liters.</li>
+    <li><strong>LED grow light</strong> and a plug-in <strong>timer</strong>, unless you have a very bright window.</li>
+  </ul>
+  <h4>To turn it into deep water culture, add</h4>
+  <ul class="checks">
+    <li><strong>Aquarium air pump</strong> rated for the tote, roughly 1 L of air per minute for every 4 L of water.</li>
+    <li><strong>Air stone</strong>, <strong>airline tubing</strong> and a <strong>check valve</strong>.</li>
+  </ul>
+
+  <h3>Build a Kratky tote</h3>
+  <figure class="fig narrow">
+    <div data-art="lid"></div>
+    <figcaption><strong>Lid layout for a 25 L tote.</strong> Six cups for lettuce, herbs or bok choy. For kale, chard or tomatoes use the three cups marked with a ring.</figcaption>
+  </figure>
+  <ol class="steps">
+    <li><strong>Mark the holes.</strong> Space cups about 15 to 20 cm (6 to 8 in) apart and at least 5 cm (2 in) from the edge.</li>
+    <li><strong>Drill the holes.</strong> Use the hole saw at low speed. A scrap block under the lid stops it from cracking. Check that each cup sits snugly with its lip on the lid.</li>
+    <li><strong>Mark the fill line.</strong> Put the lid on with a cup in place. Mark the inside wall 1 to 2 cm (about ½ in) above the bottom of the cup.</li>
+    <li><strong>Mix the solution</strong> following Chapter 5, and fill to the mark.</li>
+    <li><strong>Plant.</strong> Set each seedling, still in its cube, into a cup. The bottom of the cube should sit in the solution.</li>
+    <li><strong>Cover the gaps.</strong> Put foil or a disc of cardboard over each cube to keep light off the wet surface. This stops algae.</li>
+    <li><strong>Hang the light</strong> at the height the maker recommends, and set the timer (Chapter 6).</li>
+    <li><strong>Leave it.</strong> Check the plants daily and the water level weekly. Do not refill to the top.</li>
+  </ol>
+
+  <h3>One plant in a jar</h3>
+  <p>A 1 L (1 qt) wide-mouth jar with a 7.5 cm (3 in) net cup in the mouth grows one herb or lettuce. Wrap the jar in paper, a sock, or foil tape to block light; leave a slit to see the water level. A jar runs dry faster than a tote, so you will top it up a few times: add solution to about halfway, never to the top.</p>
+
+  <h3>Upgrade to deep water culture</h3>
+  <ol class="steps">
+    <li><strong>Drill a small hole</strong> high on the side of the tote, or run the airline under the lid edge.</li>
+    <li><strong>Connect the pump</strong> to the air stone: pump, tubing, check valve (arrow pointing toward the stone), tubing, air stone.</li>
+    <li><strong>Place the stone</strong> in the middle of the tote floor. Set the pump on a shelf above the water line.</li>
+    <li><strong>Fill higher.</strong> For the first week, fill so the solution touches the bottom of the cups. Once roots are 5 to 10 cm (2 to 4 in) long, keep the level 2 to 3 cm (1 in) below the cups.</li>
+    <li><strong>Run the pump all the time.</strong> If it stops for more than a few hours, roots start to suffer.</li>
+  </ol>
+
+  <div class="note caution">
+    <strong>Water and electricity</strong>
+    <p>Plug the pump and light into an outlet above the reservoir level. Give each cord a drip loop: a dip below the outlet, so water running down the cord drips off before it reaches the plug. A GFCI (RCD) outlet adds protection.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 4 -->
+<section class="chapter" id="seeds" data-title="Start seeds and cuttings">
+  <p class="chapter-no">Chapter 4</p>
+  <div class="tank"><h2>Start seeds and cuttings</h2></div>
+  <p class="lede">Seedlings start in small cubes on a tray, then move into the system once their roots poke out of the bottom. That usually takes two weeks.</p>
+
+  <figure class="fig">
+    <div data-art="seed-steps"></div>
+    <figcaption><strong>From seed to transplant, for lettuce.</strong> Most leafy greens follow the same schedule. Parsley, chives and peppers take longer; the plant profiles in Chapter 7 give the days for each.</figcaption>
+  </figure>
+
+  <ol class="steps">
+    <li><strong>Soak the cubes.</strong> Rockwool starts out alkaline. Soak cubes for an hour in water adjusted to pH 5.5, then shake off the excess. Peat and coco plugs need only plain water.</li>
+    <li><strong>Sow.</strong> Drop 2 or 3 seeds into each cube's hole. Tiny seeds that need light, like lettuce, go on the surface; larger seeds, like basil or kale, about 5 mm (¼ in) deep.</li>
+    <li><strong>Cover.</strong> Set the cubes in a tray under a clear dome or plastic wrap to keep them humid. Keep them at 20 to 24 °C (68 to 75 °F), unless the profile says otherwise.</li>
+    <li><strong>Give light as soon as they sprout.</strong> Remove the dome and put them under the grow light. Seedlings left in the dark for even a day stretch and fall over.</li>
+    <li><strong>Thin to one.</strong> When the first true leaves appear, snip extra seedlings at the base with scissors. Pulling them damages the keeper's roots.</li>
+    <li><strong>Feed lightly.</strong> Keep 1 cm (½ in) of quarter-strength solution in the tray, about EC 0.4 to 0.6. Let the cubes stay moist, never sitting in a puddle.</li>
+    <li><strong>Transplant</strong> when white roots show through the bottom of the cube. Set the whole cube in a net cup.</li>
+  </ol>
+
+  <h3>Start from cuttings</h3>
+  <p>Mint, basil, watercress and oregano root easily from cuttings, which skips weeks of waiting. Cut a 10 cm (4 in) stem just below a leaf pair, strip the lower leaves, and stand it in a glass of plain water in bright, indirect light. Change the water every few days. When the roots are 3 to 5 cm (1 to 2 in) long, usually within 7 to 14 days, set the stem in a net cup with a few clay pebbles or a slit rockwool cube to hold it upright.</p>
+
+  <div class="note leaf">
+    <strong>Sow a little, often</strong>
+    <p>Fast crops such as arugula, cilantro, lettuce and bok choy are best sown in small batches every two to three weeks. You get a steady supply instead of a glut followed by nothing.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 5 -->
+<section class="chapter" id="solution" data-title="Mix and manage the solution">
+  <p class="chapter-no">Chapter 5</p>
+  <div class="tank"><h2>Mix and manage the solution</h2></div>
+  <p class="lede">The nutrient solution is the soil of a hydroponic garden. Two numbers describe it: EC tells you how strong it is, and pH tells you whether the plant can use it.</p>
+
+  <div class="targets" style="--cols:4">
+    <div class="w"><b>5.8–6.2</b><span>pH for most plants</span></div>
+    <div class="w"><b>0.8–2.5</b><span>EC in mS/cm, by crop</span></div>
+    <div class="w"><b>18–22 °C</b><span>Water, 65 to 72 °F</span></div>
+    <div class="w"><b>2–3 weeks</b><span>Between full changes (DWC)</span></div>
+  </div>
+
+  <h3>What is in the bottle</h3>
+  <p>Plants need about 13 mineral nutrients. Some, like calcium, react with others, like sulfate and phosphate, when concentrated together, forming a solid sludge that plants cannot use. That is why most hydroponic nutrients come in two parts, A and B: each is safe on its own and only meets the other once diluted. One-part formulas exist too; follow the label.</p>
+
+  <h3>Mixing a fresh batch</h3>
+  <ol class="steps">
+    <li><strong>Start with water</strong> at room temperature. Measure its EC: most tap water reads 0.1 to 0.5. If yours is above 0.5 or very hard, consider filtered water.</li>
+    <li><strong>Add Part A</strong> at the label dose for your volume, and stir for a minute. Use half the dose for seedlings and lettuce.</li>
+    <li><strong>Add Part B</strong> the same way, and stir. Never pour A and B into each other undiluted.</li>
+    <li><strong>Check the EC</strong> against the target for your plants. Add more nutrient to raise it, plain water to lower it.</li>
+    <li><strong>Check the pH last.</strong> Nutrients change pH, so adjust only after they are in. Add pH Down a few drops at a time, stir, wait 5 minutes, and test again.</li>
+    <li><strong>Write it down.</strong> Date, EC and pH, on the log sheet at the back of this booklet.</li>
+  </ol>
+
+  <div class="tool screen-only" id="mix-tool">
+    <h4>Nutrient dose calculator</h4>
+    <div class="tool-grid">
+      <div><label for="mix-vol">Reservoir volume</label><input id="mix-vol" type="number" min="0" step="0.5" value="20"></div>
+      <div><label for="mix-unit">Unit</label><select id="mix-unit"><option value="L">liters</option><option value="gal">US gallons</option></select></div>
+      <div><label for="mix-dose">Label dose, each part</label><input id="mix-dose" type="number" min="0" step="0.1" value="2.5"></div>
+      <div><label for="mix-dunit">Dose is per</label><select id="mix-dunit"><option value="L">mL per liter</option><option value="gal">mL per US gallon</option><option value="tsp">tsp per US gallon</option></select></div>
+      <div><label for="mix-str">Strength</label><select id="mix-str"><option value="0.25">Quarter (seedlings)</option><option value="0.5">Half (lettuce, herbs)</option><option value="0.75">Three quarters</option><option value="1" selected>Full (label)</option></select></div>
+    </div>
+    <div class="tool-out"><output id="mix-out" for="mix-vol mix-unit mix-dose mix-dunit mix-str"></output></div>
+  </div>
+
+  <h3>EC: how strong is it?</h3>
+  <p>Pure water barely conducts electricity; dissolved nutrient salts do. An EC meter measures this and reports it in millisiemens per centimeter (mS/cm). Higher EC means a stronger solution. Leafy greens like it weak, around 0.8 to 1.4; tomatoes and peppers want 2.0 or more. The plant profiles give the range for each crop.</p>
+  <p>Many cheap meters show <strong>ppm</strong> instead. They measure EC and multiply it by a conversion factor, and different brands use different factors, so 1.0 mS/cm can read as 500 or 700 ppm. Check your meter's manual for its scale, and use the table below.</p>
+
+  <div class="table-wrap" data-chart="ec-table"></div>
+
+  <div class="tool screen-only" id="ec-tool">
+    <h4>EC and ppm converter</h4>
+    <div class="tool-grid">
+      <div><label for="ec-in">Reading</label><input id="ec-in" type="number" min="0" step="0.1" value="1.2"></div>
+      <div><label for="ec-from">Unit</label><select id="ec-from"><option value="ec">EC (mS/cm)</option><option value="500">ppm, 500 scale</option><option value="700">ppm, 700 scale</option></select></div>
+    </div>
+    <div class="tool-out"><output id="ec-out" for="ec-in ec-from"></output></div>
+  </div>
+
+  <h3>pH: can the plant use it?</h3>
+  <p>pH runs from 0 (acid) to 14 (alkaline), with 7 neutral. Each nutrient dissolves best in a different part of the scale. Between about 5.5 and 6.5, all of them are available at once. Outside that range, some nutrients become locked out even when they are in the water: at pH 7, iron is mostly unavailable, and new leaves turn yellow.</p>
+
+  <figure class="fig">
+    <div data-chart="availability"></div>
+    <figcaption><strong>Nutrient availability by pH, schematic.</strong> Band thickness shows roughly how available each nutrient is. Simplified from standard soilless-media availability charts; it shows the pattern, not measured values.</figcaption>
+  </figure>
+
+  <figure class="fig">
+    <div data-chart="ph-ruler"></div>
+    <figcaption><strong>What to do at each reading.</strong> In a running system, pH usually drifts up as plants feed. Small drifts within 5.5 to 6.5 are normal; do not chase every tenth.</figcaption>
+  </figure>
+
+  <div class="note caution">
+    <strong>Handle adjusters with care</strong>
+    <p>pH Down is usually phosphoric or nitric acid, and pH Up is potassium hydroxide. Wear gloves and eye protection, add a little at a time to the full reservoir, and never mix pH Up and pH Down directly.</p>
+  </div>
+
+  <h3>Topping up</h3>
+  <p><strong>Kratky:</strong> leave it alone if you can. Fast crops like lettuce usually finish before the water runs low. If the level falls below a third before harvest, add fresh solution to about halfway, never to the top: the upper roots need their air.</p>
+  <p><strong>Deep water culture:</strong> top up whenever the level drops, and let the EC reading tell you with what.</p>
+
+  <figure class="fig">
+    <div data-art="topup"></div>
+    <figcaption><strong>Reading the reservoir.</strong> Compare today's EC with the last reading. Plants rarely take water and nutrients in the same proportion, so EC drifts, and the drift tells you how to top up.</figcaption>
+  </figure>
+  <p>Even with careful top-ups, the balance of nutrients drifts as plants take more of some than others. In DWC, empty the tote and mix a fresh batch every 2 to 3 weeks. The old solution makes good fertilizer for houseplants or the garden.</p>
+
+  <h3>Warm water holds less oxygen</h3>
+  <p>Cold water holds much more dissolved oxygen than warm water. Roots in warm water suffocate, and the water molds that cause root rot thrive. Keep the solution between 18 and 22 °C (65 and 72 °F). Keep totes off sunny floors and away from heat sources. In summer, drop a frozen water bottle in the tote, or move it somewhere cooler.</p>
+  <figure class="fig">
+    <div data-chart="oxygen"></div>
+    <figcaption><strong>Oxygen dissolved in fully aerated fresh water</strong>, at sea level. Standard solubility values. Even with an air stone, water cannot hold more than this.</figcaption>
+  </figure>
+</section>
+
+<!-- ============================================================ 6 -->
+<section class="chapter" id="light" data-title="Light and temperature">
+  <p class="chapter-no">Chapter 6</p>
+  <div class="tank"><h2>Light and temperature</h2></div>
+  <p class="lede">Light is the plant's food supply; nutrients are only the vitamins. Most disappointing indoor harvests come from too little light.</p>
+
+  <div class="targets" style="--cols:4">
+    <div class="l"><b>14–16 h</b><span>Light per day, most crops</span></div>
+    <div class="l"><b>12–17</b><span>DLI for greens and herbs</span></div>
+    <div class="l"><b>20–30</b><span>DLI for tomatoes and peppers</span></div>
+    <div class="l"><b>6–12</b><span>DLI for microgreens</span></div>
+  </div>
+
+  <h3>Daily light integral</h3>
+  <p>A plant does not care how bright the light is at any instant; it cares about the total it gets in a day. That total is the <strong>daily light integral</strong>, or DLI, counted in moles of light per square meter per day. Grow light makers publish <strong>PPFD</strong> maps: the light intensity in µmol/m²/s at a given hanging height. Multiply by the hours the light is on:</p>
+  <p class="nowrap"><strong>DLI = PPFD × hours × 0.0036</strong></p>
+  <p>The same DLI can come from a dimmer light left on longer, or a brighter light for fewer hours. Longer and dimmer is gentler and cheaper to buy, up to about 16 to 18 hours.</p>
+
+  <figure class="fig">
+    <div data-chart="dli"></div>
+    <figcaption><strong>DLI from light intensity and hours.</strong> Find your light's PPFD at canopy height in its manual, then read across to your timer setting.</figcaption>
+  </figure>
+
+  <h3>No light meter?</h3>
+  <p>Hang the light at the height its maker recommends for leafy greens, then let the plants tell you:</p>
+  <ul>
+    <li><strong>Too little:</strong> long pale stems, leaves far apart, plants leaning toward the light. Lower the light or add hours.</li>
+    <li><strong>Too much:</strong> bleached or yellow-white top leaves, crisp edges, leaves cupping upward. Raise the light or cut hours.</li>
+  </ul>
+  <p>A sunny windowsill gives plenty of light in summer but often less than a DLI of 5 in winter: fine for a jar of mint, not enough for lettuce. Light leaving a plant hungry is the most common cause of weak growth.</p>
+
+  <div class="note light">
+    <strong>Give plants a night</strong>
+    <p>Run the light on a timer, not around the clock. Most plants grow better with a dark period, and spinach, bok choy and cilantro flower early under long days. Give those 10 to 14 hours.</p>
+  </div>
+
+  <h3>Temperature</h3>
+  <p>Most leafy greens and many herbs are cool-season plants: they grow best at 16 to 22 °C (60 to 72 °F) and turn bitter or flower when it is warmer. Basil, tomatoes and peppers are warm-season plants that sulk below 18 °C (65 °F). Group plants by temperature, not just by solution.</p>
+
+  <div data-chart="climate"></div>
+</section>
+
+<!-- ============================================================ 7 -->
+<section class="chapter" id="plants" data-title="Plant profiles">
+  <p class="chapter-no">Chapter 7</p>
+  <div class="tank"><h2>Plant profiles</h2></div>
+  <p class="lede">Sixteen plants that do well in simple systems, from the easiest lettuce to a challenging chili. Each profile gives the numbers to aim for, then how to start, grow and harvest the plant.</p>
+
+  <nav class="finder" id="plant-finder" aria-label="Plant finder" data-finder></nav>
+
+  <h3>Compare the plants</h3>
+  <p>The charts below put every plant side by side, so you can see which ones can share a reservoir. Plants that share a tub need overlapping pH and EC ranges, and similar temperatures.</p>
+
+  <div data-chart="solution"></div>
+
+  <h3>Plants that share a tub</h3>
+  <div class="table-wrap keep" data-tubs></div>
+  <p>Basil also grows well in the medium group if it is warm enough. Give mint its own container whatever the group: its roots take over.</p>
+
+  <div data-chart="timeline"></div>
+
+  <div class="note">
+    <strong>How to read a profile</strong>
+    <p><span class="print-inline">Each plant has two facing pages.</span> First come the targets to set your meters to, a timeline in weeks, the systems that suit the plant, and problems to watch for. Then the three stages: start, grow and harvest. Each stage number is colored like its part of the timeline, and the mini bars use the same scales as the charts above.</p>
+    <p class="screen-only">Use <b>Print this plant</b> to print one profile on a single landscape sheet, to keep next to your setup.</p>
+  </div>
+
+  <div class="profile-zone">
+    <nav class="plant-bar screen-only" aria-label="Jump to a plant" data-plant-bar></nav>
+    <div class="profiles" data-profiles></div>
+  </div>
+</section>
+
+<!-- ============================================================ 8 -->
+<section class="chapter" id="micro" data-title="Microgreens on mats">
+  <p class="chapter-no">Chapter 8</p>
+  <div class="tank"><h2>Microgreens on mats</h2></div>
+  <p class="lede">Microgreens are seedlings harvested at their first leaves. They take one to three weeks, need no nutrients for most varieties, and pack a lot of flavor into a small tray.</p>
+
+  <div class="targets" style="--cols:4">
+    <div class="g"><b>8–12 days</b><span>Seed to harvest, most kinds</span></div>
+    <div class="w"><b>2–4 days</b><span>Blackout, covered and weighted</span></div>
+    <div class="l"><b>12–16 h</b><span>Light per day after blackout</span></div>
+    <div class="w"><b>EC 0–0.8</b><span>Plain water, or a weak feed</span></div>
+  </div>
+
+  <h3>What you need</h3>
+  <ul class="checks">
+    <li>Two shallow trays per crop: one with drainage holes, one without. The standard size is 25 × 50 cm (10 × 20 in).</li>
+    <li>A hydroponic grow mat cut to fit: hemp, jute, coco or similar.</li>
+    <li>Microgreen seed. Buy seed sold for sprouting or microgreens: garden seed may be treated with fungicide.</li>
+    <li>A spray bottle, a third tray or board to use as a blackout cover, and a light.</li>
+  </ul>
+
+  <h3>Grow a tray</h3>
+  <ol class="steps">
+    <li><strong>Soak</strong> large seeds such as peas and sunflowers for 8 to 12 hours. Small seeds need no soaking, and jelly-coated seeds (arugula, basil, mustard) must not be soaked.</li>
+    <li><strong>Wet the mat</strong> in the holed tray until it is fully soaked, and let the excess drain.</li>
+    <li><strong>Sow evenly.</strong> Weigh the seed (see the table) and sprinkle it so seeds touch but do not pile up. Mist well.</li>
+    <li><strong>Blackout.</strong> Cover with an upside-down tray and set a weight of 2 to 5 kg (5 to 10 lb) on top. The weight helps roots grip the mat and makes stems sturdy. Mist once or twice a day.</li>
+    <li><strong>Uncover</strong> when the seedlings push the cover up and are 3 to 5 cm (1 to 2 in) tall. They will be pale yellow; they turn green under light within a day.</li>
+    <li><strong>Bottom-water.</strong> Pour water into the lower tray, not over the leaves. Keep about 5 mm (¼ in) of water there and empty any that sits for more than a day. From this point, slow growers like basil and pea shoots benefit from a weak feed at EC 0.5 to 0.8.</li>
+    <li><strong>Harvest</strong> when the first leaves (cotyledons) are fully open, or as the first true leaves appear. Cut just above the mat with sharp scissors. Rinse only right before eating.</li>
+  </ol>
+
+  <div class="table-wrap" data-chart="micro-table"></div>
+  <div data-chart="micro-timeline"></div>
+
+  <div class="tool screen-only" id="seed-tool">
+    <h4>Seed for your tray size</h4>
+    <div class="tool-grid">
+      <div><label for="seed-crop">Crop</label><select id="seed-crop"></select></div>
+      <div><label for="seed-w">Tray width</label><input id="seed-w" type="number" min="1" step="0.5" value="10"></div>
+      <div><label for="seed-l">Tray length</label><input id="seed-l" type="number" min="1" step="0.5" value="20"></div>
+      <div><label for="seed-u">Unit</label><select id="seed-u"><option value="in">inches</option><option value="cm">cm</option></select></div>
+    </div>
+    <div class="tool-out"><output id="seed-out" for="seed-crop seed-w seed-l seed-u"></output></div>
+  </div>
+  <p class="print-only">For other tray sizes, scale the seed by area: a 25 × 50 cm (10 × 20 in) tray is about 1,290 cm² (200 in²). A 13 × 13 cm (5 × 5 in) tray needs one eighth of the listed weight.</p>
+
+  <div class="note caution">
+    <strong>Mold or root hairs?</strong>
+    <p>Fine white fuzz on the roots near the seeds is normal root hair, and disappears when misted. Gray, cobwebby growth that spreads across stems and smells musty is mold: improve airflow with a small fan, water less, and sow more thinly next time.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 9 -->
+<section class="chapter" id="routine" data-title="Routine care">
+  <p class="chapter-no">Chapter 9</p>
+  <div class="tank"><h2>Routine care</h2></div>
+  <p class="lede">A few minutes a day and a short weekly check keep almost every problem small. Copy this list onto the fridge.</p>
+
+  <h3>Every day, two minutes</h3>
+  <ul class="checks">
+    <li>Look at the plants: color, new growth, any wilting or spots.</li>
+    <li>Check that the light came on and the pump is bubbling.</li>
+    <li>Microgreens: mist or bottom-water, and lift the cover during blackout.</li>
+  </ul>
+  <h3>Every 2 to 3 days (deep water culture)</h3>
+  <ul class="checks">
+    <li>Check the water level and top up (Chapter 5).</li>
+    <li>Measure EC and pH. Adjust pH if it is outside 5.5 to 6.5.</li>
+    <li>Feel the water. If it is warm to the touch, it is too warm.</li>
+  </ul>
+  <h3>Every week</h3>
+  <ul class="checks">
+    <li>Kratky: check the water level through the side or by lifting a corner of the lid.</li>
+    <li>Lift one plant and look at the roots. They should be white or cream, and smell fresh.</li>
+    <li>Check leaf undersides for pests.</li>
+    <li>Harvest from cut-and-come-again plants: basil, kale, chard, mint, chives.</li>
+    <li>Write a line in the log.</li>
+  </ul>
+  <h3>Every 2 to 3 weeks (deep water culture)</h3>
+  <ul class="checks">
+    <li>Empty the tote, rinse it, and mix a fresh batch of solution.</li>
+  </ul>
+  <h3>Between crops</h3>
+  <ul class="checks">
+    <li>Throw out old cubes and roots. Rinse cups, tote and air stone.</li>
+    <li>Scrub off any film, then soak or wipe everything with a sanitizing solution. One option is 3% hydrogen peroxide diluted 1 part to 10 parts water. Rinse well.</li>
+    <li>Soak air stones in the same solution, and replace them when the bubbles get large and uneven.</li>
+    <li>Calibrate the pH pen with its buffer solutions, about once a month.</li>
+  </ul>
+
+  <div class="note">
+    <strong>Look after the pH pen</strong>
+    <p>A pH pen is only as good as its last calibration. Store the tip moist in its storage solution, never in plain or distilled water, and calibrate with fresh buffer. If readings wander, calibrate before you adjust anything.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 10 -->
+<section class="chapter" id="trouble" data-title="Troubleshooting">
+  <p class="chapter-no">Chapter 10</p>
+  <div class="tank"><h2>Troubleshooting</h2></div>
+  <p class="lede">Most problems start in the reservoir. Before you treat a leaf, check the water, in this order.</p>
+
+  <ol class="steps">
+    <li><strong>pH.</strong> Is it between 5.5 and 6.5? A wrong pH causes most yellow-leaf problems, even when the nutrients are there.</li>
+    <li><strong>EC.</strong> Is it within the plant's range? Too low starves; too high burns.</li>
+    <li><strong>Water temperature.</strong> Is it below 22 °C (72 °F)? Warm water leads to root rot.</li>
+    <li><strong>Roots.</strong> Are they white and crisp, with an air gap or bubbles? Brown and slimy means rot.</li>
+    <li><strong>Light.</strong> Is the timer working, and is the light at the right height?</li>
+  </ol>
+
+  <h3>Read the leaves</h3>
+  <p>Where a symptom shows up is a clue. Nutrients that can move inside the plant (nitrogen, magnesium, potassium) are pulled from old leaves to feed new ones, so shortages show low down first. Nutrients that cannot move (iron, calcium) show on new growth at the top.</p>
+  <div class="symptoms" data-chart="symptoms"></div>
+
+  <h3>Pests</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Pest</th><th>Signs</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><th>Aphids</th><td>Clusters of small green, black or white insects on new growth and leaf undersides; sticky leaves.</td><td>Rinse off with a spray of water. Wipe with insecticidal soap. Check new plants before they join the others.</td></tr>
+        <tr><th>Fungus gnats</th><td>Tiny black flies around wet cubes and trays.</td><td>Let the top of the cubes dry, cover cube tops, use yellow sticky traps.</td></tr>
+        <tr><th>Spider mites</th><td>Fine pale speckles on leaves, fine webbing, in warm dry rooms.</td><td>Wash leaves, raise humidity, remove badly affected leaves. Insecticidal soap every 3 to 5 days.</td></tr>
+        <tr><th>Thrips</th><td>Silvery streaks and tiny black dots on leaves.</td><td>Blue or yellow sticky traps, insecticidal soap, remove damaged leaves.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Other common problems</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Problem</th><th>Likely cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><th>Seeds do not sprout</th><td>Too cold or too hot, old seed, cube too wet</td><td>Check the germination temperature in the profile; buy fresh seed; drain the cubes</td></tr>
+        <tr><th>Seedlings fall over at the base</th><td>Damping off, a fungal rot from wet, still air</td><td>Water less, add a small fan, sow more thinly</td></tr>
+        <tr><th>Green slime on cubes or in the tote</th><td>Algae, from light reaching the water</td><td>Cover cube tops, block light leaks, clean between crops</td></tr>
+        <tr><th>pH rises fast every day</th><td>Normal in early growth; or alkaline tap water</td><td>Adjust every 2 to 3 days; consider filtered water</td></tr>
+        <tr><th>pH swings wildly</th><td>Very soft or RO water has no buffer</td><td>Add a Cal-Mag supplement before nutrients</td></tr>
+        <tr><th>Water smells bad</th><td>Rotting roots or plant matter</td><td>Remove dead material, change the solution, check the water temperature</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================================================ 11 -->
+<section class="chapter" id="reference" data-title="Grow log and reference">
+  <p class="chapter-no">Chapter 11</p>
+  <div class="tank"><h2>Grow log and reference</h2></div>
+  <p class="lede">Write down every reading. After two or three crops your own notes will be more useful than any chart, including the ones in this book.</p>
+
+  <div class="table-wrap keep">
+    <table class="log">
+      <caption>Grow log: system <span class="muted">____________</span> started <span class="muted">____________</span></caption>
+      <thead><tr><th style="width:14%">Date</th><th style="width:9%">pH</th><th style="width:9%">EC</th><th style="width:12%">Water °C</th><th style="width:13%">Level / top-up</th><th>Notes: plants, roots, changes</th></tr></thead>
+      <tbody data-log-rows="16"></tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap keep page-break">
+    <table class="log">
+      <caption>Planting log</caption>
+      <thead><tr><th style="width:20%">Plant and variety</th><th style="width:13%">Sown</th><th style="width:13%">Sprouted</th><th style="width:13%">Transplanted</th><th style="width:13%">First harvest</th><th>Notes</th></tr></thead>
+      <tbody data-log-rows="16"></tbody>
+    </table>
+  </div>
+
+  <h3 class="page-break">Conversions</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>To convert</th><th>Into</th><th>Do this</th></tr></thead>
+      <tbody>
+        <tr><td>EC (mS/cm)</td><td>ppm, 500 scale</td><td>multiply by 500</td></tr>
+        <tr><td>EC (mS/cm)</td><td>ppm, 700 scale</td><td>multiply by 700</td></tr>
+        <tr><td>µS/cm</td><td>mS/cm (EC)</td><td>divide by 1,000</td></tr>
+        <tr><td>CF</td><td>EC</td><td>divide by 10</td></tr>
+        <tr><td>°C</td><td>°F</td><td>multiply by 1.8, add 32</td></tr>
+        <tr><td>US gallons</td><td>liters</td><td>multiply by 3.785</td></tr>
+        <tr><td>US quarts</td><td>liters</td><td>multiply by 0.946</td></tr>
+        <tr><td>mL per gallon</td><td>mL per liter</td><td>divide by 3.785</td></tr>
+        <tr><td>teaspoon</td><td>mL</td><td>about 5 mL (tablespoon: about 15 mL)</td></tr>
+        <tr><td>PPFD and hours</td><td>DLI</td><td>PPFD × hours × 0.0036</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Glossary</h3>
+  <dl class="notes-list glossary">
+    <div><dt>Air gap</dt><dd>The space between the lid and the water in a Kratky system, where upper roots take in oxygen.</dd></div>
+    <div><dt>Blackout</dt><dd>The first days of a microgreen crop, kept covered and weighted in the dark.</dd></div>
+    <div><dt>Bolting</dt><dd>When a plant sends up a flower stalk; leaves turn bitter or tough. Triggered by heat or long days.</dd></div>
+    <div><dt>Cal-Mag</dt><dd>A calcium and magnesium supplement, used with soft or filtered water.</dd></div>
+    <div><dt>Check valve</dt><dd>A one-way valve on an airline that stops water flowing back into the pump.</dd></div>
+    <div><dt>Cotyledons</dt><dd>The first pair of seed leaves. True leaves come next and look like the adult plant's.</dd></div>
+    <div><dt>DLI</dt><dd>Daily light integral: the total light a plant receives in a day, in mol/m²/day.</dd></div>
+    <div><dt>DWC</dt><dd>Deep water culture: roots submerged in solution that an air stone keeps oxygenated.</dd></div>
+    <div><dt>EC</dt><dd>Electrical conductivity: how strong the nutrient solution is, in mS/cm.</dd></div>
+    <div><dt>Kratky</dt><dd>A passive method: fill once, and the falling water level creates an air gap for the roots.</dd></div>
+    <div><dt>Medium</dt><dd>The material that holds the plant in place: rockwool, coco coir, clay pebbles.</dd></div>
+    <div><dt>Net cup</dt><dd>A slotted plastic basket that holds a plant in a hole in the lid.</dd></div>
+    <div><dt>pH</dt><dd>How acid or alkaline the solution is. Hydroponic target: 5.8 to 6.2.</dd></div>
+    <div><dt>PPFD</dt><dd>Light intensity reaching the plants, in µmol/m²/s.</dd></div>
+    <div><dt>ppm</dt><dd>Parts per million: an estimate of dissolved salts calculated from EC. Depends on the meter's scale.</dd></div>
+    <div><dt>Root rot</dt><dd>Brown, slimy, dying roots, usually caused by Pythium water molds in warm, poorly aerated water.</dd></div>
+    <div><dt>Tipburn</dt><dd>Brown leaf edges on young leaves, caused by calcium not reaching fast-growing tissue.</dd></div>
+  </dl>
+
+  <h3>Further reading</h3>
+  <ul>
+    <li>B. A. Kratky, <em>Three Non-Circulating Hydroponic Methods for Growing Lettuce</em>, Acta Horticulturae 843 (2009), and his University of Hawaii extension bulletins on non-circulating hydroponics.</li>
+    <li>Cornell University Controlled Environment Agriculture, <em>Hydroponic Lettuce Handbook</em> and <em>Hydroponic Spinach Handbook</em>.</li>
+    <li>University extension services (search your state or country) for free guides on hydroponics and indoor growing.</li>
+    <li>Your nutrient maker's feed chart: it is written for that exact formula, and it wins over any general chart.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ PRINT: notes pages and back cover -->
+<section class="notes-page print-only" data-notes-template>
+  <h2>Notes</h2>
+  <div class="lines"></div>
+</section>
+<section class="back-cover print-only" aria-hidden="true"><div data-art="back"></div></section>
+
+</main>
+</div>
+
+<footer class="site-foot screen-only">
+  <p>Roots in Water: a practical guide to simple hydroponics. Ranges are compiled starting points from university controlled-environment growing guides and common grower references; your nutrient maker's chart and your own plants come first.</p>
+  <p>Set in Atkinson Hyperlegible Next, by the Braille Institute, under the SIL Open Font License.</p>
+</footer>
+
+<div class="tip" role="tooltip" aria-hidden="true"></div>
+<noscript><p style="padding:1rem;max-width:40rem;margin:auto">The diagrams and charts in this guide are drawn with JavaScript. Turn it on to see them, or download the PDF.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "roots-in-water",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roots in Water: a practical guidebook to simple hydroponics (web + printable PDF booklet)",
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "pdf": "node scripts/build-pdf.mjs",
+    "pdf:letter": "node scripts/build-pdf.mjs --paper=letter",
+    "pdf:a4": "node scripts/build-pdf.mjs --paper=a4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "playwright": "^1.66.0"
+  }
+}
