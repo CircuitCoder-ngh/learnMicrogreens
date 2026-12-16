@@ -58,8 +58,28 @@ The site is plain HTML, CSS and JavaScript with self-hosted fonts. There is no b
 | `docs/pdf/roots-in-water-booklet-letter.pdf` | **Ready to fold.** Two pages per side of US Letter, already in booklet order. |
 | `docs/pdf/roots-in-water-a5.pdf` | Reading copy with A5 pages. |
 | `docs/pdf/roots-in-water-booklet-a4.pdf` | **Ready to fold** on A4. |
+| `docs/pdf/...-1-fronts.pdf`, `...-2-backs.pdf`, `...-2-backs-reversed.pdf` | The ready-to-fold booklets split for printers that print on one side only. See below. |
 
 To print the ready-to-fold file: print **double-sided**, **flip on short edge**, at **actual size** (not "fit to page"). Stack the sheets in order, fold the stack in half, and staple along the fold. The booklet is 18 sheets (US Letter) or 19 sheets (A4), which a long-reach stapler handles. Without one, open a regular stapler flat over a piece of cardboard and bend the staple ends by hand, or split it into two booklets.
+
+### Print on a one-sided printer
+
+If your printer cannot print on both sides, use the fold-ready booklet split into three files (US Letter shown; the A4 files are the same with `a4` in the name):
+
+| File | What it holds |
+|---|---|
+| `roots-in-water-booklet-letter-1-fronts.pdf` | The front of every sheet |
+| `roots-in-water-booklet-letter-2-backs.pdf` | The back of every sheet, first sheet first |
+| `roots-in-water-booklet-letter-2-backs-reversed.pdf` | The same backs, last sheet first |
+
+Print at actual size, with the same settings both times. Page N of the fronts and backs files is sheet N, so you can reprint a spoiled sheet on its own.
+
+1. **Test with one sheet.** On the top sheet in the tray, pencil a small X in a corner at the end that goes into the printer first, on the side facing you. Print page 1 of the fronts file. Put the same sheet back turned over end to end, like turning a notepad page: the X now faces away from you, at the end that goes in last. Print page 1 of the backs file. Fold it with the cover outside: the cover and page 2 should be back to back, both the right way up. If page 2 is upside down, reload with the other end going in first for the real run.
+2. **Print the fronts.** Load 18 sheets (19 for A4), pencil the X on the top sheet again, and print the whole fronts file. Let inkjet ink dry for a few minutes.
+3. **Print the backs.** Turn the whole pile over end to end, as in the test, without shuffling it, and load it. If the cover sheet is now on top (the sheet the printer takes first), print the backs file. If it is at the bottom, print the backs-reversed file.
+4. **Fold and staple.** Stack the sheets with the cover sheet outside and pages 36 and 37 (38 and 39 for A5) in the middle, fold in half, and staple along the fold.
+
+If the printer pulls in two sheets at once on the second pass, fan the pile and load it a few sheets at a time, printing the matching pages of the backs file (for example 1–6, then 7–12, then 13–18).
 
 ### Rebuild the PDFs after editing
 

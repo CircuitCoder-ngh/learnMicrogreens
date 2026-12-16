@@ -10,6 +10,9 @@
  *   roots-in-water-booklet-<sheet>.pdf ready to fold: two pages per sheet side, in
  *                                      saddle-stitch order. Print double-sided,
  *                                      flip on the short edge, fold in half, staple.
+ *   roots-in-water-booklet-<sheet>-1-fronts.pdf, -2-backs.pdf, -2-backs-reversed.pdf
+ *                                      the same booklet split for printers that
+ *                                      print on one side only (see README).
  *
  * How it works: Chromium prints the page twice. The first pass finds which page
  * each chapter and plant profile starts on, and how many pages there are. The
@@ -88,6 +91,33 @@ async function impose(readBuf, paper) {
   out.setSubject("Print double-sided, flip on the short edge, fold in half and staple.");
   out.setCreator("Roots in Water build script");
   return out.save();
+}
+
+// For printers that cannot print on both sides: the fold-ready booklet split
+// into its fronts and its backs. Page N of each file is sheet N; the reversed
+// backs file starts from the last sheet, for when the reloaded pile is the
+// other way up.
+async function splitForManualDuplex(bookletBytes, paper) {
+  const src = await PDFDocument.load(bookletBytes);
+  const sheets = src.getPageCount() / 2;
+  const base = paper.booklet.replace(/\.pdf$/, "");
+  const parts = [
+    [`${base}-1-fronts.pdf`, "fronts (print first)", (i) => 2 * i],
+    [`${base}-2-backs.pdf`, "backs, first sheet first", (i) => 2 * i + 1],
+    [`${base}-2-backs-reversed.pdf`, "backs, last sheet first", (i) => 2 * (sheets - 1 - i) + 1],
+  ];
+  const names = [];
+  for (const [name, what, pick] of parts) {
+    const out = await PDFDocument.create();
+    const pages = await out.copyPages(src, Array.from({ length: sheets }, (_, i) => pick(i)));
+    pages.forEach((pg) => out.addPage(pg));
+    out.setTitle(`Roots in Water: fold-ready booklet, ${what}`);
+    out.setSubject("For printers without two-sided printing. See README: Print on a one-sided printer.");
+    out.setCreator("Roots in Water build script");
+    await writeFile(path.join(OUT, name), await out.save());
+    names.push(name);
+  }
+  return names;
 }
 
 async function build(browser, port, key) {
@@ -174,10 +204,13 @@ async function build(browser, port, key) {
   if (count % 4) throw new Error(`${paper.read}: ${count} pages is not a multiple of 4; the padding changed the layout`);
 
   await writeFile(path.join(OUT, paper.read), readBytes);
-  await writeFile(path.join(OUT, paper.booklet), await impose(readBytes, paper));
+  const bookletBytes = await impose(readBytes, paper);
+  await writeFile(path.join(OUT, paper.booklet), bookletBytes);
+  const manual = await splitForManualDuplex(bookletBytes, paper);
   await page.close();
   console.log(`${paper.label}: ${count} pages (${pad} notes page${pad === 1 ? "" : "s"} added)`);
   console.log(`  docs/pdf/${paper.read}\n  docs/pdf/${paper.booklet}`);
+  for (const f of manual) console.log(`  docs/pdf/${f}`);
   console.log(`  chapters start on pages: ${ids.map((id) => `${id} ${pageOf[id]}`).join(", ")}`);
   console.log(`  plant profiles start on pages: ${plants.map(({ id }) => pageOf[id]).join(", ")}`);
   for (const w of warnings) console.warn(`  WARNING: ${w}`);
